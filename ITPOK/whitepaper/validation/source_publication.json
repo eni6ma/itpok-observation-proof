@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/eni6ma/itpok-observation-proof",
+  "branch_at_verification": "main",
+  "verified_source_commit": "ea2e213dc5bb9d928affdb271cec6d0ea19c31dc",
+  "source_snapshot_url": "https://github.com/eni6ma/itpok-observation-proof/tree/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4",
+  "verification": "Successful GitHub CLI push followed by authenticated repository API confirmation of the main commit and ITPOK/lean4 contents.",
+  "formalization_status": "preliminary_uncompiled",
+  "compiler_status": "NOT_RUN",
+  "proof_holes": 11,
+  "theorem_declarations": 45,
+  "source_declaration_hashes": {
+    "RosarioWang/Algebra.lean": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
+    "RosarioWang/FiniteProbability.lean": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
+    "RosarioWang/Protocol.lean": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
+    "RosarioWang/SecuritySketch.lean": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
+    "RosarioWang.lean": "3bfb1d45951bfed7f7c41c09fa7b09f73a94d6539408192f5d00426539d6e29a"
+  },
+  "publication_link_update_preserves_equations_algorithms_bibliography": true,
+  "pdf_sha256": "b66c559527a49d681b674d4cc09a0dce5cafb25a1ad627361b32988e63aad79b",
+  "pdf_bytes": 268023,
+  "pdf_pages": 32,
+  "immutable_source_links_in_pdf": 8,
+  "visual_review_pages": [
+    1,
+    29,
+    30,
+    31,
+    32
+  ],
+  "visual_review_result": "passed",
+  "document_audit": "passed"
+}

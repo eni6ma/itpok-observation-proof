@@ -4,7 +4,7 @@ Companion to **Rosario–Wang Final Draft, Version 2.2**; its algebra and securi
 
 Start with **ROSARIO_WANG_Lean4_Proof_Sketch.md** for the mathematical targets, plain-language pseudocode, model boundaries, and proof-obligation map.
 
-**Assigned repository directory:** `ITPOK/lean4` in [eni6ma/itpok-observation-proof](https://github.com/eni6ma/itpok-observation-proof). The local package is prepared for that destination; the publication receipt records whether a push has occurred.
+**Published source snapshot:** [`ITPOK/lean4`, commit `ea2e213`](https://github.com/eni6ma/itpok-observation-proof/tree/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4) in [eni6ma/itpok-observation-proof](https://github.com/eni6ma/itpok-observation-proof). The immutable source commit is `ea2e213dc5bb9d928affdb271cec6d0ea19c31dc`. Publication does not alter the preliminary formalization status recorded below.
 
 ## Source files
 

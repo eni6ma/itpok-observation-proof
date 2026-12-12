@@ -2,9 +2,9 @@
 
 **Source status:** preliminary, uncompiled Lean 4 / Mathlib sketch. Prepared December 11, 2026.
 
-**Repository destination:** https://github.com/eni6ma/itpok-observation-proof  
-**Assigned directory:** `ITPOK/lean4`  
-**Publication state:** authenticated push pending; no published commit is asserted.
+**Repository:** https://github.com/eni6ma/itpok-observation-proof  
+**Published source directory:** [`ITPOK/lean4`](https://github.com/eni6ma/itpok-observation-proof/tree/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4)  
+**Immutable source commit:** [`ea2e213dc5bb9d928affdb271cec6d0ea19c31dc`](https://github.com/eni6ma/itpok-observation-proof/commit/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc)
 
 This registry covers all 45 theorem declarations and the `simulationTapeEquiv` definition containing two inverse-proof obligations. The local source inventory finds 11 admitted proof bodies, no custom axiom declarations, and no missing local module imports. Lean, Lake, and Elan were unavailable; no row is a claimed kernel-checked result.
 
@@ -24,67 +24,67 @@ The additional registered definition has two admitted proof fields. O rows may a
 
 | Registry ID | Declaration | Paper anchor | Stage |
 |:--|:--|:--|:--|
-| RW-L4-A01 | [`update_authKey`](RosarioWang/Algebra.lean#L49) | Equation (7); Section 4.1 | S |
-| RW-L4-A02 | [`extract_maskedOffset`](RosarioWang/Algebra.lean#L56) | Equations (7), (24); Section 8.1 | S |
-| RW-L4-A03 | [`honest_direct_key`](RosarioWang/Algebra.lean#L62) | Equation (7); Theorem 6.1 | S |
-| RW-L4-A04 | [`maskedOffset_bijective`](RosarioWang/Algebra.lean#L68) | Equation (17); Section 9.1 | S |
-| RW-L4-A05 | [`weightedSum_add`](RosarioWang/Algebra.lean#L88) | Equations (8), (16); supporting algebra | S |
-| RW-L4-A06 | [`weightedSum_mul_right`](RosarioWang/Algebra.lean#L93) | Equations (8), (16); supporting algebra | S |
-| RW-L4-A07 | [`weightedSum_congr`](RosarioWang/Algebra.lean#L97) | Equation (16); supporting algebra | S |
-| RW-L4-A08 | [`affine_authentication`](RosarioWang/Algebra.lean#L106) | Equation (8); Section 4.2 | S |
-| RW-L4-A09 | [`gateResidual_eq_zero_iff`](RosarioWang/Algebra.lean#L130) | Equation (10); Section 5.2 | S |
-| RW-L4-A10 | [`gate_expansion`](RosarioWang/Algebra.lean#L135) | Equation (15); Theorems 6.1, 7.1 | S |
-| RW-L4-A11 | [`honest_gate_check`](RosarioWang/Algebra.lean#L143) | Equations (15), (16); Theorem 6.1 | S |
-| RW-L4-A12 | [`zero_output_accepts`](RosarioWang/Algebra.lean#L169) | Equation (14); Theorem 6.1 | S |
-| RW-L4-A13 | [`blinded_batch_expansion`](RosarioWang/Algebra.lean#L174) | Equations (15), (16), (20) | S |
-| RW-L4-A14 | [`batch_completeness`](RosarioWang/Algebra.lean#L185) | Equation (16); Theorem 6.1 | S |
-| RW-L4-A15 | [`authenticated_batch_completeness`](RosarioWang/Algebra.lean#L203) | Equations (13)-(16); Theorem 6.1 | S |
-| RW-L4-A16 | [`simulateU_check`](RosarioWang/Algebra.lean#L226) | Equation (28); Section 9.2 | S |
-| RW-L4-A17 | [`accepting_pair_determined`](RosarioWang/Algebra.lean#L232) | Equations (14), (28); Section 9.2 | S |
-| RW-L4-A18 | [`honest_response_simulation_identity`](RosarioWang/Algebra.lean#L242) | Equation (29); Theorem 9.1 | S |
-| RW-L4-A19 | [`batchV_bijective`](RosarioWang/Algebra.lean#L254) | Equation (29); Section 9.2 | S |
-| RW-L4-A20 | [`opening_difference`](RosarioWang/Algebra.lean#L268) | Equation (18); Section 6.2 | S |
-| RW-L4-A21 | [`distinct_opening_forces_key`](RosarioWang/Algebra.lean#L284) | Equation (18); Section 6.2 | S |
-| RW-L4-A22 | [`opening_key_unique`](RosarioWang/Algebra.lean#L294) | Equation (18); Section 6.2 | S |
+| RW-L4-A01 | [`update_authKey`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L49) | Equation (7); Section 4.1 | S |
+| RW-L4-A02 | [`extract_maskedOffset`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L56) | Equations (7), (24); Section 8.1 | S |
+| RW-L4-A03 | [`honest_direct_key`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L62) | Equation (7); Theorem 6.1 | S |
+| RW-L4-A04 | [`maskedOffset_bijective`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L68) | Equation (17); Section 9.1 | S |
+| RW-L4-A05 | [`weightedSum_add`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L88) | Equations (8), (16); supporting algebra | S |
+| RW-L4-A06 | [`weightedSum_mul_right`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L93) | Equations (8), (16); supporting algebra | S |
+| RW-L4-A07 | [`weightedSum_congr`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L97) | Equation (16); supporting algebra | S |
+| RW-L4-A08 | [`affine_authentication`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L106) | Equation (8); Section 4.2 | S |
+| RW-L4-A09 | [`gateResidual_eq_zero_iff`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L130) | Equation (10); Section 5.2 | S |
+| RW-L4-A10 | [`gate_expansion`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L135) | Equation (15); Theorems 6.1, 7.1 | S |
+| RW-L4-A11 | [`honest_gate_check`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L143) | Equations (15), (16); Theorem 6.1 | S |
+| RW-L4-A12 | [`zero_output_accepts`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L169) | Equation (14); Theorem 6.1 | S |
+| RW-L4-A13 | [`blinded_batch_expansion`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L174) | Equations (15), (16), (20) | S |
+| RW-L4-A14 | [`batch_completeness`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L185) | Equation (16); Theorem 6.1 | S |
+| RW-L4-A15 | [`authenticated_batch_completeness`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L203) | Equations (13)-(16); Theorem 6.1 | S |
+| RW-L4-A16 | [`simulateU_check`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L226) | Equation (28); Section 9.2 | S |
+| RW-L4-A17 | [`accepting_pair_determined`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L232) | Equations (14), (28); Section 9.2 | S |
+| RW-L4-A18 | [`honest_response_simulation_identity`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L242) | Equation (29); Theorem 9.1 | S |
+| RW-L4-A19 | [`batchV_bijective`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L254) | Equation (29); Section 9.2 | S |
+| RW-L4-A20 | [`opening_difference`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L268) | Equation (18); Section 6.2 | S |
+| RW-L4-A21 | [`distinct_opening_forces_key`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L284) | Equation (18); Section 6.2 | S |
+| RW-L4-A22 | [`opening_key_unique`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L294) | Equation (18); Section 6.2 | S |
 
 ### Protocol
 
 | Registry ID | Declaration | Paper anchor | Stage |
 |:--|:--|:--|:--|
-| RW-L4-P01 | [`affineForm_authenticated`](RosarioWang/Protocol.lean#L62) | Equation (8); Section 4.2 | S |
-| RW-L4-P02 | [`invalid_witness_has_bad_constraint`](RosarioWang/Protocol.lean#L100) | Section 7.4; Theorem 7.1 | S |
-| RW-L4-P03 | [`updated_keys_authenticate`](RosarioWang/Protocol.lean#L126) | Equation (7); Section 7.1 | S |
-| RW-L4-P04 | [`honest_trace_recovered`](RosarioWang/Protocol.lean#L168) | Equations (7), (24); Theorem 6.1 | S |
-| RW-L4-P05 | [`protocol_complete`](RosarioWang/Protocol.lean#L176) | Theorem 6.1; Equations (14)-(16) | O; own: C1 |
-| RW-L4-P06 | [`extractTrial_valid`](RosarioWang/Protocol.lean#L221) | Section 8.1; Theorem 8.1; Equation (4) | S |
+| RW-L4-P01 | [`affineForm_authenticated`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L62) | Equation (8); Section 4.2 | S |
+| RW-L4-P02 | [`invalid_witness_has_bad_constraint`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L100) | Section 7.4; Theorem 7.1 | S |
+| RW-L4-P03 | [`updated_keys_authenticate`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L126) | Equation (7); Section 7.1 | S |
+| RW-L4-P04 | [`honest_trace_recovered`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L168) | Equations (7), (24); Theorem 6.1 | S |
+| RW-L4-P05 | [`protocol_complete`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L176) | Theorem 6.1; Equations (14)-(16) | O; own: C1 |
+| RW-L4-P06 | [`extractTrial_valid`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L221) | Section 8.1; Theorem 8.1; Equation (4) | S |
 
 ### FiniteProbability
 
 | Registry ID | Declaration | Paper anchor | Stage |
 |:--|:--|:--|:--|
-| RW-L4-F01 | [`finiteProb_congr`](RosarioWang/FiniteProbability.lean#L38) | Sections 7-9; finite probability infrastructure | S |
-| RW-L4-F02 | [`finiteProb_false`](RosarioWang/FiniteProbability.lean#L42) | Sections 7-9; finite probability infrastructure | S |
-| RW-L4-F03 | [`finiteProb_true`](RosarioWang/FiniteProbability.lean#L46) | Sections 7-9; finite probability infrastructure | S |
-| RW-L4-F04 | [`finiteProb_mono`](RosarioWang/FiniteProbability.lean#L52) | Equation (25); Section 8.1 | S |
-| RW-L4-F05 | [`finiteProb_equiv`](RosarioWang/FiniteProbability.lean#L66) | Equations (17), (29)-(30); Sections 6.2, 9 | S |
-| RW-L4-F06 | [`finiteLawEq_of_equiv`](RosarioWang/FiniteProbability.lean#L88) | Equation (30); Theorem 9.1 | S |
-| RW-L4-F07 | [`finiteProb_linear_zero`](RosarioWang/FiniteProbability.lean#L111) | Equation (19); Section 7.2 | O; own: F1 |
-| RW-L4-F08 | [`finiteProb_quadratic_root_le_two`](RosarioWang/FiniteProbability.lean#L122) | Equations (20)-(21); Section 7.2 | O; own: F2 |
-| RW-L4-F09 | [`finiteProb_gap`](RosarioWang/FiniteProbability.lean#L134) | Equation (25); Section 8.1 | O; own: F3 |
+| RW-L4-F01 | [`finiteProb_congr`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L38) | Sections 7-9; finite probability infrastructure | S |
+| RW-L4-F02 | [`finiteProb_false`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L42) | Sections 7-9; finite probability infrastructure | S |
+| RW-L4-F03 | [`finiteProb_true`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L46) | Sections 7-9; finite probability infrastructure | S |
+| RW-L4-F04 | [`finiteProb_mono`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L52) | Equation (25); Section 8.1 | S |
+| RW-L4-F05 | [`finiteProb_equiv`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L66) | Equations (17), (29)-(30); Sections 6.2, 9 | S |
+| RW-L4-F06 | [`finiteLawEq_of_equiv`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L88) | Equation (30); Theorem 9.1 | S |
+| RW-L4-F07 | [`finiteProb_linear_zero`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L111) | Equation (19); Section 7.2 | O; own: F1 |
+| RW-L4-F08 | [`finiteProb_quadratic_root_le_two`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L122) | Equations (20)-(21); Section 7.2 | O; own: F2 |
+| RW-L4-F09 | [`finiteProb_gap`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L134) | Equation (25); Section 8.1 | O; own: F3 |
 
 ### SecuritySketch
 
 | Registry ID | Declaration | Paper anchor | Stage |
 |:--|:--|:--|:--|
-| RW-L4-S01 | [`bad_accept_bound`](RosarioWang/SecuritySketch.lean#L55) | Equation (23); Theorem 7.1 | O; own: S1 |
-| RW-L4-S02 | [`extraction_gap`](RosarioWang/SecuritySketch.lean#L76) | Equation (25); Theorem 8.1 | D; depends: F3, S1 |
-| RW-L4-S03 | [`fresh_trials_failure`](RosarioWang/SecuritySketch.lean#L88) | Equation (26); Section 8.2 | O; own: E2 |
-| RW-L4-S04 | [`extraction_tail_bound`](RosarioWang/SecuritySketch.lean#L96) | Equation (26); Theorem 8.1 | O; own: E3 |
-| RW-L4-S05 | [`expected_queries_bound`](RosarioWang/SecuritySketch.lean#L114) | Equation (26); Theorem 8.1 | O; own: E4 |
-| RW-L4-S06 | [`simulationTapeEquiv`](RosarioWang/SecuritySketch.lean#L195) | Equations (17), (29); Sections 9.1-9.2 | O; own: Z1a, Z1b |
-| RW-L4-S07 | [`views_match_under_reparameterization`](RosarioWang/SecuritySketch.lean#L209) | Equations (28)-(30); Theorem 9.1 | O; own: Z2; depends: Z1a, Z1b |
-| RW-L4-S08 | [`perfect_view_simulation`](RosarioWang/SecuritySketch.lean#L221) | Equation (30); Theorem 9.1 | D; depends: Z1a, Z1b, Z2 |
-| RW-L4-S09 | [`perfect_full_view_simulation`](RosarioWang/SecuritySketch.lean#L230) | Equations (30)-(31); Section 9.3; Theorem 9.1 | D; depends: Z1a, Z1b, Z2 |
+| RW-L4-S01 | [`bad_accept_bound`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L55) | Equation (23); Theorem 7.1 | O; own: S1 |
+| RW-L4-S02 | [`extraction_gap`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L76) | Equation (25); Theorem 8.1 | D; depends: F3, S1 |
+| RW-L4-S03 | [`fresh_trials_failure`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L88) | Equation (26); Section 8.2 | O; own: E2 |
+| RW-L4-S04 | [`extraction_tail_bound`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L96) | Equation (26); Theorem 8.1 | O; own: E3 |
+| RW-L4-S05 | [`expected_queries_bound`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L114) | Equation (26); Theorem 8.1 | O; own: E4 |
+| RW-L4-S06 | [`simulationTapeEquiv`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L195) | Equations (17), (29); Sections 9.1-9.2 | O; own: Z1a, Z1b |
+| RW-L4-S07 | [`views_match_under_reparameterization`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L209) | Equations (28)-(30); Theorem 9.1 | O; own: Z2; depends: Z1a, Z1b |
+| RW-L4-S08 | [`perfect_view_simulation`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L221) | Equation (30); Theorem 9.1 | D; depends: Z1a, Z1b, Z2 |
+| RW-L4-S09 | [`perfect_full_view_simulation`](https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L230) | Equations (30)-(31); Section 9.3; Theorem 9.1 | D; depends: Z1a, Z1b, Z2 |
 
 ## Claim and dependency details
 
