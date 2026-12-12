@@ -1,0 +1,7 @@
+{
+  "status": "NOT_RUN",
+  "security_certification": false,
+  "mode": "sketch_build",
+  "commands": [],
+  "reason": "Lake is unavailable. Install the selected Lean toolchain first."
+}

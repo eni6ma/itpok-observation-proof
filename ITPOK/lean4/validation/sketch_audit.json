@@ -1,0 +1,124 @@
+{
+  "status": "UNCOMPILED_PRELIMINARY_SKETCH",
+  "scope": "Text inventory only; no Lean parsing or kernel checking performed",
+  "compiler_tools_found": {
+    "lean": null,
+    "lake": null,
+    "elan": null
+  },
+  "total_lean_lines": 963,
+  "theorem_declaration_count": 45,
+  "explicit_proof_hole_count": 11,
+  "custom_axiom_count": 0,
+  "missing_local_import_count": 0,
+  "modules": [
+    {
+      "path": "RosarioWang/Algebra.lean",
+      "sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
+      "lines": 306,
+      "theorem_declarations": [
+        "update_authKey",
+        "extract_maskedOffset",
+        "honest_direct_key",
+        "maskedOffset_bijective",
+        "weightedSum_add",
+        "weightedSum_mul_right",
+        "weightedSum_congr",
+        "affine_authentication",
+        "gateResidual_eq_zero_iff",
+        "gate_expansion",
+        "honest_gate_check",
+        "zero_output_accepts",
+        "blinded_batch_expansion",
+        "batch_completeness",
+        "authenticated_batch_completeness",
+        "simulateU_check",
+        "accepting_pair_determined",
+        "honest_response_simulation_identity",
+        "batchV_bijective",
+        "opening_difference",
+        "distinct_opening_forces_key",
+        "opening_key_unique"
+      ],
+      "proof_hole_lines": [],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    },
+    {
+      "path": "RosarioWang/FiniteProbability.lean",
+      "sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
+      "lines": 147,
+      "theorem_declarations": [
+        "finiteProb_congr",
+        "finiteProb_false",
+        "finiteProb_true",
+        "finiteProb_mono",
+        "finiteProb_equiv",
+        "finiteLawEq_of_equiv",
+        "finiteProb_linear_zero",
+        "finiteProb_quadratic_root_le_two",
+        "finiteProb_gap"
+      ],
+      "proof_hole_lines": [
+        115,
+        125,
+        138
+      ],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    },
+    {
+      "path": "RosarioWang/Protocol.lean",
+      "sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
+      "lines": 234,
+      "theorem_declarations": [
+        "affineForm_authenticated",
+        "invalid_witness_has_bad_constraint",
+        "updated_keys_authenticate",
+        "honest_trace_recovered",
+        "protocol_complete",
+        "extractTrial_valid"
+      ],
+      "proof_hole_lines": [
+        185
+      ],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    },
+    {
+      "path": "RosarioWang/SecuritySketch.lean",
+      "sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
+      "lines": 259,
+      "theorem_declarations": [
+        "bad_accept_bound",
+        "extraction_gap",
+        "fresh_trials_failure",
+        "extraction_tail_bound",
+        "expected_queries_bound",
+        "views_match_under_reparameterization",
+        "perfect_view_simulation",
+        "perfect_full_view_simulation"
+      ],
+      "proof_hole_lines": [
+        73,
+        93,
+        102,
+        121,
+        203,
+        206,
+        217
+      ],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    },
+    {
+      "path": "RosarioWang.lean",
+      "sha256": "3bfb1d45951bfed7f7c41c09fa7b09f73a94d6539408192f5d00426539d6e29a",
+      "lines": 17,
+      "theorem_declarations": [],
+      "proof_hole_lines": [],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    }
+  ]
+}

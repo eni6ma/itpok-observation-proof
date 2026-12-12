@@ -1,0 +1,8 @@
+{
+  "status": "SOURCE_REGISTRY_MATCH_PASSED",
+  "theorems_matched": 45,
+  "registered_entries": 46,
+  "all_source_hashes_match": true,
+  "all_declaration_start_lines_match": true,
+  "lean_compilation": "NOT_RUN"
+}
