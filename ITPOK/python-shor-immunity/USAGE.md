@@ -1,13 +1,15 @@
 # Usage: finite-model Shor-immunity experiment
 
-This note records the reproduction path for the Python finite-model suite in this directory, the companion Lean 4 package, the published quantum period-finding immunity paper, and the observation laboratory.
+This note records the reproduction path for the Python finite-model suite in this directory, the companion Lean 4 package, and the published paper.
 
 ## Linked artifacts
 
-- Repository directory: [https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK)
-- Observation laboratory: [https://github.com/eni6ma/itpok-observation-lab](https://github.com/eni6ma/itpok-observation-lab)
+- Python source: [https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK/python-shor-immunity](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK/python-shor-immunity)
+- Lean 4 source: [https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK/lean4](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK/lean4)
 - Lean 4 package: [../lean4/README.md](../lean4/README.md)
 - Published paper: [../whitepaper/ROSARIO_WANG_Quantum_Period_Finding_Immunity.pdf](../whitepaper/ROSARIO_WANG_Quantum_Period_Finding_Immunity.pdf)
+- Python validation evidence: [validation/](validation/)
+- Lean 4 validation evidence: [../lean4/validation/](../lean4/validation/)
 - Experiment README: [README.md](README.md)
 
 ## Quickstart

@@ -1,6 +1,6 @@
 # Rosario–Wang: native designated-verifier model in Lean 4
 
-This package formalizes the finite arithmetic experiment in the [RW-Circuit paper](../whitepaper/ROSARIO_WANG_Final_Draft.md), §§3–10 and Theorem 12.1. The setup samples a fresh hidden field key and privately delivers complementary shares. The verifier is designated even though the arithmetic relation is public. This package does not formalize the separate public proof backend.
+This package formalizes the finite arithmetic experiment accompanying the published paper [Immunity of Information-Theoretic Proof of Knowledge from Quantum Shor HSP Attacks](../whitepaper/ROSARIO_WANG_Quantum_Period_Finding_Immunity.pdf). The setup samples a fresh hidden field key and privately delivers complementary shares. The verifier is designated even though the arithmetic relation is public. This package does not formalize the separate public proof backend.
 
 The [earlier sketch](ROSARIO_WANG_Lean4_Proof_Sketch.md) and [proof registry](PROOF_REGISTRY.md) record the starting obligations; use the current source and axiom audit for proof status.
 

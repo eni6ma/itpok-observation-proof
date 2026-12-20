@@ -5,10 +5,11 @@ This directory contains a self-contained Python standard-library suite built on 
 Related artifacts:
 
 - [USAGE.md](USAGE.md): quickstart commands, expected pass output, and links
-- [Quantum period-finding immunity paper](../whitepaper/ROSARIO_WANG_Quantum_Period_Finding_Immunity.pdf)
+- [Immunity of Information-Theoretic Proof of Knowledge from Quantum Shor HSP Attacks](../whitepaper/ROSARIO_WANG_Quantum_Period_Finding_Immunity.pdf)
 - [Lean 4 package](../lean4/README.md)
-- [ITPOK directory on GitHub](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK)
-- [Observation laboratory](https://github.com/eni6ma/itpok-observation-lab)
+- [Python source on GitHub](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK/python-shor-immunity)
+- [Lean 4 source on GitHub](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK/lean4)
+- [Python validation evidence](validation/)
 
 ## Scope and claim boundary
 
@@ -39,4 +40,4 @@ Or directly via `unittest`:
 python3 -m unittest discover -s tests -v
 ```
 
-See [USAGE.md](USAGE.md) for the expected `[PASS]` line, Lean 4 check commands, and links to the published paper and observation laboratory.
+See [USAGE.md](USAGE.md) for the expected `[PASS]` line, Lean 4 check commands, and links to the published paper and source trees.

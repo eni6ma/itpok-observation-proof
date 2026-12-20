@@ -1,0 +1,16 @@
+[INFO] Running finite-model Shor-immunity Python verification suite
+test_shor_dlog_control_recovers_every_secret_mod_7 (test_shor_immunity.TestDLogControl.test_shor_dlog_control_recovers_every_secret_mod_7) ... ok
+test_conditional_fibers_gf5_gf7_gf11 (test_shor_immunity.TestNC1WitnessIndependentViews.test_conditional_fibers_gf5_gf7_gf11) ... ok
+test_full_tape_enumeration_gf5_exact_law_equality (test_shor_immunity.TestNC1WitnessIndependentViews.test_full_tape_enumeration_gf5_exact_law_equality) ... ok
+test_phi_setup_bijection_exhaustive (test_shor_immunity.TestNC1WitnessIndependentViews.test_phi_setup_bijection_exhaustive) ... ok
+test_all_dishonest_responses_gf5_have_at_most_two_roots (test_shor_immunity.TestNC2QuadraticRootsAndTrivialStabilizer.test_all_dishonest_responses_gf5_have_at_most_two_roots) ... ok
+test_isolated_quadratic_roots_trivial_stabilizer_and_flat_dft (test_shor_immunity.TestNC2QuadraticRootsAndTrivialStabilizer.test_isolated_quadratic_roots_trivial_stabilizer_and_flat_dft) ... ok
+test_honest_accept_and_second_query_rejected (test_shor_immunity.TestNC3OneShotDeltaErasure.test_honest_accept_and_second_query_rejected) ... ok
+test_tampered_response_rejected_and_delta_erased (test_shor_immunity.TestNC3OneShotDeltaErasure.test_tampered_response_rejected_and_delta_erased) ... ok
+test_gf5_minimax_and_gf7_uniformity (test_shor_immunity.TestSmallFieldBounds.test_gf5_minimax_and_gf7_uniformity) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.097s
+
+OK
+[PASS] ITPOK python-shor-immunity unittest suite passed
