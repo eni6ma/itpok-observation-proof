@@ -2,6 +2,14 @@
 
 This directory contains a self-contained Python standard-library suite built on the vendored `RW-S6` algebraic engine (`protocol_core.py`). Its tests evaluate finite-field models over prime fields `GF(5)`, `GF(7)`, and `GF(11)` and contrast them with a discrete-logarithm Fourier control on `Z_7 x Z_7`.
 
+Related artifacts:
+
+- [USAGE.md](USAGE.md): quickstart commands, expected pass output, and links
+- [Quantum period-finding immunity paper](../whitepaper/ROSARIO_WANG_Quantum_Period_Finding_Immunity.pdf)
+- [Lean 4 package](../lean4/README.md)
+- [ITPOK directory on GitHub](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK)
+- [Observation laboratory](https://github.com/eni6ma/itpok-observation-lab)
+
 ## Scope and claim boundary
 
 - Python exhaustively checks finite algebraic negations of the three Shor/abelian-HSP preconditions (`NC-1`, `NC-2`, and `NC-3`) on small prime fields, paired with a discrete-logarithm DFT control that recovers the secret from the dual annihilator line.
@@ -30,3 +38,5 @@ Or directly via `unittest`:
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+
+See [USAGE.md](USAGE.md) for the expected `[PASS]` line, Lean 4 check commands, and links to the published paper and observation laboratory.

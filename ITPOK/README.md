@@ -1,12 +1,16 @@
 # Rosario–Wang ITPOK: Lean 4 formalization, finite-model Shor-immunity experiment, and white paper
 
-This directory contains the Version 2.2 white paper, the kernel-checked Lean 4 finite-field formalization, and the Python finite-model Shor-immunity experiment.
+This directory contains the Version 2.2 white paper, the quantum period-finding immunity paper, the kernel-checked Lean 4 finite-field formalization, and the Python finite-model Shor-immunity experiment.
 
 - [White paper PDF](whitepaper/ROSARIO_WANG_Final_Draft.pdf)
 - [Editable Markdown](whitepaper/ROSARIO_WANG_Final_Draft.md)
+- [Quantum period-finding immunity paper](whitepaper/ROSARIO_WANG_Quantum_Period_Finding_Immunity.pdf)
 - [Lean 4 project and build instructions](lean4/README.md)
 - [Complete proof registry](lean4/PROOF_REGISTRY.md)
 - [Python finite-model Shor-immunity experiment](python-shor-immunity/README.md)
+- [Experiment usage, expected pass output, and artifact links](python-shor-immunity/USAGE.md)
+- [Observation laboratory](https://github.com/eni6ma/itpok-observation-lab)
+- [This directory on GitHub](https://github.com/eni6ma/itpok-observation-proof/tree/main/ITPOK)
 
 ## Verified scope and claim boundary
 
