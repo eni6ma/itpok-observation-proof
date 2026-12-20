@@ -1,20 +1,20 @@
 {
-  "status": "UNCOMPILED_PRELIMINARY_SKETCH",
+  "status": "SOURCE_INVENTORY",
   "scope": "Text inventory only; no Lean parsing or kernel checking performed",
   "compiler_tools_found": {
-    "lean": null,
-    "lake": null,
-    "elan": null
+    "lean": "/Users/rosario/.elan/bin/lean",
+    "lake": "/Users/rosario/.elan/bin/lake",
+    "elan": "/Users/rosario/.elan/bin/elan"
   },
-  "total_lean_lines": 963,
-  "theorem_declaration_count": 45,
-  "explicit_proof_hole_count": 11,
+  "total_lean_lines": 1940,
+  "theorem_declaration_count": 91,
+  "explicit_proof_hole_count": 0,
   "custom_axiom_count": 0,
   "missing_local_import_count": 0,
   "modules": [
     {
       "path": "RosarioWang/Algebra.lean",
-      "sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
+      "sha256": "4aa31f10606ad6afd241dd6629d863ad0a6d37753227f5ed0bdde32b1b42b768",
       "lines": 306,
       "theorem_declarations": [
         "update_authKey",
@@ -46,8 +46,8 @@
     },
     {
       "path": "RosarioWang/FiniteProbability.lean",
-      "sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "lines": 147,
+      "sha256": "37daeef643afd61a0060ca8c8ca31cf240577c2009df6375c9d7ee23548dd944",
+      "lines": 304,
       "theorem_declarations": [
         "finiteProb_congr",
         "finiteProb_false",
@@ -55,66 +55,128 @@
         "finiteProb_mono",
         "finiteProb_equiv",
         "finiteLawEq_of_equiv",
+        "finiteProb_nonneg",
+        "finiteProb_le_one",
+        "finiteProb_singleton",
+        "finiteProb_uniform_sum",
+        "finiteProb_split",
+        "finiteProb_compl",
+        "finiteProb_prod",
+        "finiteProb_prod_le",
+        "finiteProb_avg_ite",
+        "finiteProb_as_card",
+        "finiteProb_pi",
+        "finiteProb_coord_zero",
+        "sum_update_rest",
         "finiteProb_linear_zero",
         "finiteProb_quadratic_root_le_two",
         "finiteProb_gap"
       ],
-      "proof_hole_lines": [
-        115,
-        125,
-        138
+      "proof_hole_lines": [],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    },
+    {
+      "path": "RosarioWang/Geometry.lean",
+      "sha256": "2611d86485bd415d74c2b6a3f0a5a3a97f991794fb097ec8888b290b5eaaac72",
+      "lines": 51,
+      "theorem_declarations": [
+        "projection_table_iff",
+        "s3_rank_decomposition",
+        "s3_rank_coordinates_unique",
+        "s3_carry_iff"
       ],
+      "proof_hole_lines": [],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    },
+    {
+      "path": "RosarioWang/Primitive.lean",
+      "sha256": "a063068ecda4f57358574650058ef9c9dbe687488aa6226e9964bfb3a48f285d",
+      "lines": 158,
+      "theorem_declarations": [
+        "verifyDecision_iff",
+        "extractFromOffsets_eq_trial",
+        "trialGood_iff_extractor",
+        "native_primitive_contract",
+        "extracted_profile_witness",
+        "xForm_eval",
+        "offsets_match",
+        "response_matches",
+        "verifier_accepts",
+        "altered_tag_rejected",
+        "altered_batch_rejected",
+        "recovered_input",
+        "extractor_returns_valid_input"
+      ],
+      "proof_hole_lines": [],
       "custom_axiom_declarations": [],
       "missing_local_imports": []
     },
     {
       "path": "RosarioWang/Protocol.lean",
-      "sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
-      "lines": 234,
+      "sha256": "48530f3d25c68a40e80b70ed933179d18beffce094eb878b49e8d30e19086791",
+      "lines": 270,
       "theorem_declarations": [
         "affineForm_authenticated",
         "invalid_witness_has_bad_constraint",
         "updated_keys_authenticate",
         "honest_trace_recovered",
+        "verifierBatch_expansion",
+        "outputKey_expansion",
         "protocol_complete",
         "extractTrial_valid"
       ],
-      "proof_hole_lines": [
-        185
-      ],
+      "proof_hole_lines": [],
       "custom_axiom_declarations": [],
       "missing_local_imports": []
     },
     {
       "path": "RosarioWang/SecuritySketch.lean",
-      "sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "lines": 259,
+      "sha256": "ee4a26799db4ad4434a34e540ecad030f6dcc875f9bd76ec619179b53c10b4f7",
+      "lines": 537,
       "theorem_declarations": [
+        "fixed_bad_bound",
         "bad_accept_bound",
         "extraction_gap",
+        "seeded_extraction_gap",
         "fresh_trials_failure",
         "extraction_tail_bound",
         "expected_queries_bound",
+        "conditionedSetup_reconstruct",
+        "conditioned_vMsg",
         "views_match_under_reparameterization",
         "perfect_view_simulation",
-        "perfect_full_view_simulation"
+        "perfect_full_view_simulation",
+        "full_setup_view_simulation"
       ],
-      "proof_hole_lines": [
-        73,
-        93,
-        102,
-        121,
-        203,
-        206,
-        217
+      "proof_hole_lines": [],
+      "custom_axiom_declarations": [],
+      "missing_local_imports": []
+    },
+    {
+      "path": "RosarioWang/ShorClassical.lean",
+      "sha256": "38ff7a5844313d22c7366d61561bbbc3e29b0c522dd615933c20828f079c5237",
+      "lines": 272,
+      "theorem_declarations": [
+        "finiteProb_prod_and",
+        "phi_setup_bijective",
+        "phi_setup_mask_uniform_given_verifier",
+        "phi_setup_delta_uniform_given_prover",
+        "witness_independent_honest_views",
+        "quadratic_root_card_le_two",
+        "isolated_indicator_stabilizer_trivial",
+        "isolated_indicator_stabilizer_trivial_zmod",
+        "one_shot_delta_erasure"
       ],
+      "proof_hole_lines": [],
       "custom_axiom_declarations": [],
       "missing_local_imports": []
     },
     {
       "path": "RosarioWang.lean",
-      "sha256": "3bfb1d45951bfed7f7c41c09fa7b09f73a94d6539408192f5d00426539d6e29a",
-      "lines": 17,
+      "sha256": "28ded35ee7d679bca8cecf8aabb05790601b7e6da29dceec74561d60894e2635",
+      "lines": 42,
       "theorem_declarations": [],
       "proof_hole_lines": [],
       "custom_axiom_declarations": [],

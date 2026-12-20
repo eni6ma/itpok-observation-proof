@@ -4,8 +4,8 @@
   "paper_source_version": "2.1; Appendix F companion revision",
   "repository_url": "https://github.com/eni6ma/itpok-observation-proof",
   "assigned_directory": "ITPOK/lean4",
-  "publication_status": "PUBLISHED_SOURCE_SNAPSHOT",
-  "published_commit": "ea2e213dc5bb9d928affdb271cec6d0ea19c31dc",
+  "publication_status": "PENDING_AUTHENTICATED_PUSH",
+  "published_commit": null,
   "compiler_status": "NOT_RUN",
   "dependency_assessment": "Source-level review; not a kernel-generated dependency report",
   "theorem_count": 45,
@@ -41,8 +41,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L49"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A02",
@@ -58,8 +57,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L56"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A03",
@@ -75,8 +73,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L62"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A04",
@@ -92,8 +89,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L68"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A05",
@@ -109,8 +105,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L88"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A06",
@@ -126,8 +121,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L93"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A07",
@@ -143,8 +137,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L97"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A08",
@@ -160,8 +153,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L106"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A09",
@@ -177,8 +169,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L130"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A10",
@@ -194,8 +185,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L135"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A11",
@@ -211,8 +201,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L143"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A12",
@@ -228,8 +217,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L169"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A13",
@@ -245,8 +233,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L174"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A14",
@@ -262,8 +249,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L185"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A15",
@@ -279,8 +265,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L203"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A16",
@@ -296,8 +281,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L226"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A17",
@@ -313,8 +297,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L232"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A18",
@@ -330,8 +313,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L242"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A19",
@@ -347,8 +329,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L254"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A20",
@@ -364,8 +345,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L268"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A21",
@@ -381,8 +361,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L284"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-A22",
@@ -398,8 +377,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Algebra.lean#L294"
+      "module_sha256": "fa515ec3d0ddc5da71ac5e548682bd54e33d8220c51701de57b19480c41cdb81"
     },
     {
       "id": "RW-L4-P01",
@@ -415,8 +393,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L62"
+      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c"
     },
     {
       "id": "RW-L4-P02",
@@ -434,8 +411,7 @@
       "intended_proof_dependencies": [
         "C0: instantiate valid circuit semantics"
       ],
-      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L100"
+      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c"
     },
     {
       "id": "RW-L4-P03",
@@ -451,8 +427,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L126"
+      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c"
     },
     {
       "id": "RW-L4-P04",
@@ -468,8 +443,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L168"
+      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c"
     },
     {
       "id": "RW-L4-P05",
@@ -492,8 +466,7 @@
         "authenticated_batch_completeness",
         "zero_output_accepts"
       ],
-      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L176"
+      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c"
     },
     {
       "id": "RW-L4-P06",
@@ -509,8 +482,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/Protocol.lean#L221"
+      "module_sha256": "6423396e5394da829fa982fe01edaacabe7dfb272d8a05b44facbe10d737356c"
     },
     {
       "id": "RW-L4-F01",
@@ -526,8 +498,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L38"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F02",
@@ -543,8 +514,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L42"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F03",
@@ -560,8 +530,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L46"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F04",
@@ -577,8 +546,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L52"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F05",
@@ -594,8 +562,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L66"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F06",
@@ -611,8 +578,7 @@
       "direct_proof_holes": [],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L88"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F07",
@@ -630,8 +596,7 @@
       ],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L111"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F08",
@@ -649,8 +614,7 @@
       ],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L122"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-F09",
@@ -668,8 +632,7 @@
       ],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/FiniteProbability.lean#L134"
+      "module_sha256": "afa1ad3654f495459b9d74f34b99f7b9eeb31978c39627f763ddc75008ce26b5"
     },
     {
       "id": "RW-L4-S01",
@@ -693,8 +656,7 @@
         "gate_expansion",
         "finite setup averaging"
       ],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L55"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S02",
@@ -713,8 +675,7 @@
         "S1"
       ],
       "intended_proof_dependencies": [],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L76"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S03",
@@ -732,8 +693,7 @@
       ],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L88"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S04",
@@ -755,8 +715,7 @@
         "extraction_gap",
         "probability range bounds"
       ],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L96"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S05",
@@ -778,8 +737,7 @@
         "extraction_gap",
         "geometric series; E5 for oracle-counter interpretation"
       ],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L114"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S06",
@@ -798,8 +756,7 @@
       ],
       "open_dependencies": [],
       "intended_proof_dependencies": [],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L195"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S07",
@@ -823,8 +780,7 @@
         "honest_response_simulation_identity",
         "zero_output_accepts"
       ],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L209"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S08",
@@ -844,8 +800,7 @@
         "Z2"
       ],
       "intended_proof_dependencies": [],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L221"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     },
     {
       "id": "RW-L4-S09",
@@ -865,9 +820,7 @@
         "Z2"
       ],
       "intended_proof_dependencies": [],
-      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1",
-      "source_url": "https://github.com/eni6ma/itpok-observation-proof/blob/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4/RosarioWang/SecuritySketch.lean#L230"
+      "module_sha256": "fb0b13da4325fb563acb7d602f66cf57e2cf2a17f6644b5208e3d5fb5dd561c1"
     }
-  ],
-  "source_snapshot_url": "https://github.com/eni6ma/itpok-observation-proof/tree/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4"
+  ]
 }

@@ -129,7 +129,7 @@ def gateB (Δ Ka Kb Kc : F) : F :=
 
 @[simp] theorem gateResidual_eq_zero_iff (a b c : F) :
     gateResidual a b c = 0 ↔ a * b = c := by
-  simp [gateResidual]
+  simp [gateResidual, sub_eq_zero]
 
 /-- Equation (15), including the residual term for an arbitrary assignment. -/
 theorem gate_expansion (Δ a b c μa μb μc : F) :

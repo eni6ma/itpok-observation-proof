@@ -4,7 +4,6 @@ import RosarioWang.Algebra
 # Typed RW-Circuit protocol model
 
 Companion to white paper v2.1, Sections 3–6 and 8–9.
-This is preliminary source, not compiler-checked code.
 
 `NormalizedCircuit` is an explicit circuit-semantics interface. Its fields
 `eval_inputs`, `eval_gates`, and `trace_unique` must be proved for a concrete
@@ -171,18 +170,55 @@ theorem honest_trace_recovered {F : Type*} [CommRing F] {n g h : ℕ}
   funext j
   exact extract_maskedOffset (C.evalTrace w j) (ps.u j)
 
-/-- C1: end-to-end composition of already explicit algebraic proofs.
-    Status: proof obligation, not a machine-checked completeness theorem. -/
+theorem verifierBatch_expansion {F : Type*} [CommRing F] {n g h : ℕ}
+    (C : NormalizedCircuit F n g h) (ps : ProverSetup F (n + g))
+    (offsets : Fin (n + g) → F) (delta : F) (chi : Fin g → F) :
+    let v := extractedTrace ps offsets
+    let a0 := fun i => gateA0 ((C.left i).mask ps.mu) ((C.right i).mask ps.mu)
+    let a1 := fun i => gateA1 ((C.left i).eval v) ((C.right i).eval v)
+      ((C.left i).mask ps.mu) ((C.right i).mask ps.mu) (ps.mu (gateIndex i))
+    let e := fun i => gateResidual ((C.left i).eval v) ((C.right i).eval v) (v (gateIndex i))
+    verifierBatch C (verifierSetup delta ps) offsets chi =
+      batchU Finset.univ chi a0 ps.muStar + batchV Finset.univ chi a1 ps.uStar * delta +
+        weightedSum Finset.univ chi e * delta ^ 2 := by
+  dsimp only
+  let keys := updatedKeys (verifierSetup delta ps) offsets
+  have hkeys : updatedKeys (verifierSetup delta ps) offsets =
+      fun j => authKey delta (ps.mu j) (extractedTrace ps offsets j) :=
+    funext (updated_keys_authenticate delta ps offsets)
+  change batchW Finset.univ chi
+    (fun i => gateB delta ((C.left i).key delta keys) ((C.right i).key delta keys)
+      (keys (gateIndex i))) (authKey delta ps.muStar ps.uStar) = _
+  dsimp only [keys]
+  simp only [hkeys, affineForm_authenticated, gate_expansion]
+  exact blinded_batch_expansion _ _ _ _ _ _ _ _
+
+theorem outputKey_expansion {F : Type*} [CommRing F] {n g h : ℕ}
+    (C : NormalizedCircuit F n g h) (ps : ProverSetup F (n + g))
+    (offsets : Fin (n + g) → F) (delta : F) (ell : Fin h) :
+    (C.output ell).key delta (updatedKeys (verifierSetup delta ps) offsets) =
+      authKey delta ((C.output ell).mask ps.mu)
+        ((C.output ell).eval (extractedTrace ps offsets)) := by
+  rw [show updatedKeys (verifierSetup delta ps) offsets =
+    (fun j => authKey delta (ps.mu j) (extractedTrace ps offsets j)) from
+      funext (updated_keys_authenticate delta ps offsets)]
+  exact affineForm_authenticated _ _ _ _
+
+/-- Every satisfying witness passes for every setup and challenge. -/
 theorem protocol_complete {F : Type*} [Field F] {n g h : ℕ}
     (C : NormalizedCircuit F n g h) (ps : ProverSetup F (n + g))
     (delta : F) (w : Fin n → F) (hw : C.Satisfies w) (chi : Fin g → F) :
     verifierAccepts C (verifierSetup delta ps) (honestOffsets C ps w) chi
       (honestResponse C ps w chi) := by
-  -- Rewrite every direct key with honest_direct_key.
-  -- Derive affine keys with affineForm_authenticated.
-  -- Use authenticated_batch_completeness and C.eval_gates for the batch.
-  -- Use hw and zero_output_accepts for each output.
-  sorry
+  constructor
+  · change (honestResponse C ps w chi).uMsg + (honestResponse C ps w chi).vMsg * delta =
+      verifierBatch C (verifierSetup delta ps) (honestOffsets C ps w) chi
+    rw [verifierBatch_expansion, honest_trace_recovered]
+    simp [honestResponse, gateResidual, C.eval_gates, weightedSum]
+  · intro ell
+    change (C.output ell).key delta _ = (C.output ell).mask ps.mu
+    rw [outputKey_expansion, honest_trace_recovered, hw ell]
+    simp [authKey]
 
 /-- Arbitrary classical behavior. No runtime bound is imposed on these functions.
     `none` represents abort or public-format rejection.

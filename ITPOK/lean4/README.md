@@ -1,58 +1,32 @@
-# Rosario–Wang: preliminary Lean 4 proof sketch
+# Rosario–Wang: native designated-verifier model in Lean 4
 
-Companion to **Rosario–Wang Final Draft, Version 2.2**; its algebra and security targets preserve Version 2.1. Prepared December 11, 2026.
+This package formalizes the finite arithmetic experiment in the [RW-Circuit paper](../whitepaper/ROSARIO_WANG_Final_Draft.md), §§3–10 and Theorem 12.1. The setup samples a fresh hidden field key and privately delivers complementary shares. The verifier is designated even though the arithmetic relation is public. This package does not formalize the separate public proof backend.
 
-Start with **ROSARIO_WANG_Lean4_Proof_Sketch.md** for the mathematical targets, plain-language pseudocode, model boundaries, and proof-obligation map.
+The [earlier sketch](ROSARIO_WANG_Lean4_Proof_Sketch.md) and [proof registry](PROOF_REGISTRY.md) record the starting obligations; use the current source and axiom audit for proof status.
 
-**Published source snapshot:** [`ITPOK/lean4`, commit `ea2e213`](https://github.com/eni6ma/itpok-observation-proof/tree/ea2e213dc5bb9d928affdb271cec6d0ea19c31dc/ITPOK/lean4) in [eni6ma/itpok-observation-proof](https://github.com/eni6ma/itpok-observation-proof). The immutable source commit is `ea2e213dc5bb9d928affdb271cec6d0ea19c31dc`. Publication does not alter the preliminary formalization status recorded below.
+**Assigned repository directory:** `ITPOK/lean4` in [eni6ma/itpok-observation-proof](https://github.com/eni6ma/itpok-observation-proof). The local package is prepared for that destination; the publication receipt records whether a push has occurred.
 
-## Source files
+## Checked statements
+[`Protocol.lean`](RosarioWang/Protocol.lean) proves that each satisfying input passes for every setup and challenge. [`SecuritySketch.lean`](RosarioWang/SecuritySketch.lean) bounds the joint probability of acceptance and failure to recover a satisfying input by `κ = 3/Q − 2/Q²` for a fixed arbitrary classical claimant. With a prover seed sampled independently from a uniform finite space, the same bound follows by averaging. A claimant with acceptance probability `p > κ` yields a checked witness with probability at least `p − κ` per fresh trial. The repetition and survival-sum theorems use independent trial tapes; the survival sum is not a machine-level oracle cost theorem.
 
-| File | Purpose |
-|:--|:--|
-| `RosarioWang/Algebra.lean` | Authentication, multiplication, batching, extraction identities, and simulator algebra; explicit proof scripts with no proof admissions. |
-| `RosarioWang/Protocol.lean` | Typed setup, public circuit semantics, messages, verifier, claimant interface, and candidate extraction. |
-| `RosarioWang/FiniteProbability.lean` | Exact finite counting probabilities, law equality, and the three basic probability obligations. |
-| `RosarioWang/SecuritySketch.lean` | Accepted-invalid bound, extraction gap and repetition, and full-view simulation targets. |
-| `RosarioWang.lean` | Imports and `#print axioms` inspection targets. |
-| `check_lean.py` | Candidate build runner and optional strict admission gate; environment check returned NOT_RUN because Lake is unavailable. |
-| `lean-toolchain`, `lakefile.toml` | Verified compatible version pins; compilation remains pending. |
-| `audit_sketch.py` | Structural source inventory; counts proof holes and local imports. It does not run or replace Lean. |
+The simulator samples offsets and the second response uniformly, reconstructs the first response and output tags, and uses the actual verifier’s challenge or abort. `full_setup_view_simulation` proves equality of finite laws starting from the initializer’s original sample space, for the fixed witness, verifier strategy, and postprocessing in the theorem.
+
+[`Primitive.lean`](RosarioWang/Primitive.lean) connects the reusable verifier and extractor operations to the predicates in the proof. The field-17 example checks acceptance, extraction of `3`, and rejection when either the output tag or the first batch value is modified. [`Geometry.lean`](RosarioWang/Geometry.lean) proves exact table membership by Lagrange interpolation and the S3 integer decomposition and carry equations.
+
+[`ShorClassical.lean`](RosarioWang/ShorClassical.lean) formalizes the classical finite-field hypotheses corresponding to the Shor-precondition negations: `phi_setup_bijective`, `phi_setup_mask_uniform_given_verifier`, `phi_setup_delta_uniform_given_prover`, `witness_independent_honest_views`, `quadratic_root_card_le_two`, `isolated_indicator_stabilizer_trivial`, `isolated_indicator_stabilizer_trivial_zmod`, and `one_shot_delta_erasure`.
+
+## Boundary of the result
+`NormalizedCircuit` requires the caller to supply input preservation, correct multiplication outputs, and uniqueness of the gate-consistent trace. The profile theorem transfers extraction to enrollment and projections only given an equivalence with that circuit’s predicate. The package does not supply a production enrollment specification, the complete S3 field-bit compiler, framing and allocation enforcement, a bit-complexity proof, or a quantum-information formalization (Hilbert spaces, CPTP channels, Holevo capacity, or QFT unitarity).
 
 ## Status
+Kernel-checked under Lean `v4.19.0` and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b` with `0` `sorry` admissions, `0` custom axioms, and `BUILD_AND_ADMISSION_SCAN_PASSED` from `python3 check_lean.py --strict`.
 
-**Preliminary, uncompiled Lean 4 / Mathlib source.** Lean, Lake, and Elan were unavailable in the preparation environment. The algebra module has explicit candidate proofs, and security modules contain deliberately visible `sorry` obligations. Statements depending on those obligations are unfinished, including statements whose own short proof is an `exact` application of an unfinished lemma.
-
-No custom `axiom` declaration asserts a security result. This source has no claim of kernel-checked completeness, knowledge soundness, or zero knowledge yet.
-
-## Use in a Lean project
-
-The supplied Lake project pins Lean `v4.19.0` and Mathlib commit `c44e0c8ee63ca166450922a373c7409c5d26b00b` (the `v4.19.0` tag). The compatible toolchain string was verified from that Mathlib tag's public `lean-toolchain` file. This is a reproducible candidate environment; the sketch has not been compiled against it. With Elan/Lean installed, resolve the dependency and build:
+## Reproduce
 
 ```bash
-lake update
-lake exe cache get
-lake build RosarioWang.Algebra
-lake build RosarioWang.Protocol
-lake build RosarioWang.FiniteProbability
-lake build RosarioWang.SecuritySketch
+lake build
 lake env lean RosarioWang.lean
+python3 check_lean.py --strict --output-dir /path/to/test-results/rosario-wang-lean
 ```
 
-These are validation instructions, not commands already executed here. `lean-toolchain` and `lakefile.toml` pin the candidate environment. `lake update` creates the dependency manifest. The runner `python3 check_lean.py --fetch-cache` records build and axiom-output logs; adding `--strict` also rejects visible admissions or `sorryAx`. The strict gate is expected to fail until the open proofs are completed. A successful sketch build alone is not a security certificate.
-
-First resolve any elaboration or API issues. Then discharge the recorded proof obligations, instantiate the concrete circuit compiler, connect the finite experiments to the oracle execution model, and inspect every final theorem with `#print axioms`. A build that allows `sorry` is still an incomplete formalization.
-
-For a source-only inventory:
-
-```bash
-python3 audit_sketch.py
-```
-
-That command rewrites `validation/sketch_audit.json` with module hashes, counts, and detected compiler availability. It never marks a theorem as Lean-verified.
-
-## Reading convention
-
-`F` is a finite field, `Q = Fintype.card F`, `n` is the number of private inputs, `g` the number of multiplication gates, and `h` the number of required zero outputs. The designated verifier has a secret global key `delta`; the prover's setup type has no such field. Fixed strategies and auxiliary information precede fresh setup sampling.
-
-All probability claims in the source are exact finite rational statements. Oracle-machine semantics, general random-tape averaging, polynomial bit complexity, and concrete geometric-circuit compilation are explicit extension tasks in the companion guide.
+The project pins Lean `v4.19.0` and Mathlib `c44e0c8ee63ca166450922a373c7409c5d26b00b`. On a fresh checkout, use `lake update` and `lake exe cache get` before building. The strict runner separately inventories local sources, runs the build, and inspects the transitive axiom output. The new `--output-dir` keeps validation artifacts outside the source tree.

@@ -1,7 +1,30 @@
 {
-  "status": "NOT_RUN",
+  "status": "BUILD_AND_ADMISSION_SCAN_PASSED",
   "security_certification": false,
-  "mode": "sketch_build",
-  "commands": [],
-  "reason": "Lake is unavailable. Install the selected Lean toolchain first."
+  "mode": "strict",
+  "commands": [
+    {
+      "argv": [
+        "/Users/rosario/.elan/bin/lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "log": "lean_command_00.log.txt"
+    },
+    {
+      "argv": [
+        "/Users/rosario/.elan/bin/lake",
+        "env",
+        "lean",
+        "RosarioWang.lean"
+      ],
+      "exit_code": 0,
+      "log": "lean_command_01.log.txt"
+    }
+  ],
+  "visible_proof_holes": 0,
+  "custom_axioms": 0,
+  "missing_local_imports": 0,
+  "sorryAx_in_output": false,
+  "semantic_review": "Required independently of these build checks."
 }

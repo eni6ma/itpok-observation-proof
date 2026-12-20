@@ -2,6 +2,7 @@
 """Inventory Lean source; this does NOT parse, compile, or verify Lean proofs."""
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -52,8 +53,12 @@ def without_comments(text: str) -> str:
 
 def main() -> None:
     root = Path(__file__).resolve().parent
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--output-dir", type=Path, default=root / "validation")
+    args = parser.parse_args()
     modules = []
-    for path in sorted(root.rglob("*.lean")):
+    sources = [root / "RosarioWang.lean", *(root / "RosarioWang").rglob("*.lean")]
+    for path in sorted(sources):
         raw = path.read_text(encoding="utf-8")
         code = without_comments(raw)
         holes = [code.count("\n", 0, m.start()) + 1
@@ -73,7 +78,7 @@ def main() -> None:
             "missing_local_imports": missing,
         })
     report = {
-        "status": "UNCOMPILED_PRELIMINARY_SKETCH",
+        "status": "SOURCE_INVENTORY",
         "scope": "Text inventory only; no Lean parsing or kernel checking performed",
         "compiler_tools_found": {x: shutil.which(x) for x in ("lean", "lake", "elan")},
         "total_lean_lines": sum(x["lines"] for x in modules),
@@ -83,8 +88,8 @@ def main() -> None:
         "missing_local_import_count": sum(len(x["missing_local_imports"]) for x in modules),
         "modules": modules,
     }
-    out = root / "validation" / "sketch_audit.json"
-    out.parent.mkdir(exist_ok=True)
+    out = args.output_dir / "sketch_audit.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({k: v for k, v in report.items() if k != "modules"}, indent=2))
 

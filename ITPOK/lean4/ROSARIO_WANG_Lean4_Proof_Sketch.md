@@ -6,6 +6,8 @@
 **Target construction:** RW-Circuit, designated verifier, input-independent correlated randomness  
 **Deliverable:** Lean-oriented pseudocode, typed experiments, candidate algebraic proof scripts, and an explicit formalization plan
 
+This document records the historical sketch. The [current package README](README.md) identifies the checked theorems and the remaining model boundaries.
+
 ## 1. The affirmative proof target
 
 The Lean development targets the paper's constructive knowledge argument: the extractor emulates the correlation functionality, recovers the private inputs from the actual submitted offsets, checks the public relation, and repeats fresh executions until a valid witness is obtained. The same protocol has an exact simulator for the designated verifier's complete view.
